@@ -1,0 +1,61 @@
+{
+  "clips": [
+    {
+      "id": "grandparent-gu",
+      "scenarioId": "grandparent-gu",
+      "lang": "gu",
+      "title": "Grandparent emergency call (Gujarati, made-up)",
+      "audioUrl": "./audio/grandparent-gu.wav",
+      "transcript": "બા, હું છું... મારો અકસ્માત થયો છે અને મને જામીનના પૈસા માટે તાત્કાલિક પૈસા જોઈએ છે. મહેરબાની કરીને મમ્મીને કહેશો નહીં. રોકડ કુરિયર 555-0100 પર આવશે, કવરમાં રોકડ મૂકજો.",
+      "note": "Speaker-checked script fallback (Whisper has high error rate in Gujarati)",
+      "lines": [
+        {
+          "speaker": "caller",
+          "text": "બા, હું છું... મારો અકસ્માત થયો છે અને મને જામીનના પૈસા માટે તાત્કાલિક પૈસા જોઈએ છે."
+        },
+        {
+          "speaker": "caller",
+          "text": "મહેરબાની કરીને મમ્મીને કહેશો નહીં. રોકડ કુરિયર 555-0100 પર આવશે, કવરમાં રોકડ મૂકજો."
+        }
+      ]
+    },
+    {
+      "id": "ircc-ur",
+      "scenarioId": "ircc-ur",
+      "lang": "ur",
+      "title": "Fake IRCC call (Urdu, made-up)",
+      "audioUrl": "./audio/ircc-ur.wav",
+      "transcript": "IRCC: آپ کی امیگریشن فائل میں مسئلہ ہے۔ آج ہی $240 گفٹ کارڈ کے ذریعے فوری ادائیگی کریں ورنہ آپ کو ڈی پورٹ یعنی ملک بدر کر دیا جائے گا۔ کسی کو مت بتانا اور ابھی 555-0100 پر کال کریں۔",
+      "note": "Speaker-checked script fallback (Whisper has high error rate in Urdu)",
+      "lines": [
+        {
+          "speaker": "caller",
+          "text": "IRCC: آپ کی امیگریشن فائل میں مسئلہ ہے۔ آج ہی $240 گفٹ کارڈ کے ذریعے فوری ادائیگی کریں ورنہ آپ کو ڈی پورٹ یعنی ملک بدر کر دیا جائے گا۔"
+        },
+        {
+          "speaker": "caller",
+          "text": "کسی کو مت بتانا اور ابھی 555-0100 پر کال کریں۔"
+        }
+      ]
+    },
+    {
+      "id": "grandparent-en",
+      "scenarioId": "grandparent-en",
+      "lang": "en",
+      "title": "Grandparent emergency call (English, made-up)",
+      "audioUrl": "./audio/grandparent-en.wav",
+      "transcript": "Grandma, it's me. I'm in trouble and need bail money right now. Please don't tell Mom. A courier is coming to 555-0100. Put cash in an envelope.",
+      "note": "Made-up scripted call clip for local Whisper or script fallback",
+      "lines": [
+        {
+          "speaker": "caller",
+          "text": "Grandma, it's me. I'm in trouble and need bail money right now."
+        },
+        {
+          "speaker": "caller",
+          "text": "Please don't tell Mom. A courier is coming to 555-0100. Put cash in an envelope."
+        }
+      ]
+    }
+  ]
+}

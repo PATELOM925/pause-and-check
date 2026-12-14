@@ -1,0 +1,14 @@
+{
+  "name": "pause-and-check",
+  "private": true,
+  "type": "module",
+  "description": "Local, multilingual scam warning demo. No dependencies: nothing to install.",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "lint": "node tools/lint.mjs",
+    "test": "node --test",
+    "hooks": "git config core.hooksPath .githooks",
+    "start": "python3 server/bridge.py"
+  },
+  "engines": { "node": ">=22" }
+}

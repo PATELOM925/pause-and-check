@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pause and Check — Printable Family Card (5 Languages)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #123451;
+      --muted: #334155;
+      --border: #cbd5e1;
+      --accent: #00685f;
+      --accent-ink: #ffffff;
+      --warn-bg: #fef2f2;
+      --warn-border: #b91c1c;
+      --note-bg: #eff6ff;
+      --note-border: #00685f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 1.25rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      padding: 1rem;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .btn,
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.65rem 1.15rem;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      border: 2px solid var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary,
+    .back-link {
+      background: var(--surface);
+      color: var(--accent);
+    }
+
+    select { font: inherit; min-height: 48px; max-width: 100%; color: var(--ink); padding-inline: .6rem; border-radius: 8px; }
+    body { overflow-wrap: anywhere; font-size: 20px; }
+    @media (max-width: 600px) {
+      body, .card, .panel { padding: .6rem; }
+      .grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .card {
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.5rem;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .card[hidden] {
+      display: none;
+    }
+
+    .card-header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .card-header h1,
+    .card-header h2 {
+      margin: 0 0 0.25rem 0;
+      font-size: 1.5rem;
+    }
+
+    .card-subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .review-tag {
+      display: inline-block;
+      margin-top: 0.4rem;
+      padding: 0.2rem 0.6rem;
+      border: 1.5px solid #92400e;
+      background: #fef3c7;
+      color: #78350f;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+
+    .panel-warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .panel h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.15rem;
+    }
+
+    .signs-list,
+    .help-list {
+      margin: 0;
+      padding-inline-start: 1.25rem;
+    }
+
+    .signs-list li,
+    .help-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    .safeword-box {
+      margin-top: 1rem;
+      border: 2px dashed var(--ink);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      background: #f8fafc;
+    }
+
+    .safeword-line {
+      margin-top: 0.65rem;
+      border-bottom: 2px solid var(--ink);
+      height: 2rem;
+    }
+
+    .footer-note {
+      margin-top: 0.9rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    a {
+      color: #1e40af;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 12pt;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .card {
+        page-break-after: always;
+        break-after: page;
+        margin-bottom: 0;
+      }
+
+      .card:last-of-type {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="toolbar no-print">
+      <div class="toolbar-actions">
+        <a class="back-link" href="index.html">Back to Pause and Check</a>
+        <button type="button" class="btn btn-primary" id="print-btn">Print this card</button>
+      </div>
+      <select id="card-language" aria-label="Language"></select>
+    </div>
+
+    <!-- ENGLISH -->
+    <section hidden class="card" lang="en" dir="ltr" data-lang="en">
+      <header class="card-header">
+        <h2>Pause and Check — Family Scam Card (English)</h2>
+        <p class="card-subtitle">Stop before you pay, click, or share a code. This card does not prove a message is safe.</p>
+      </header>
+      <div class="grid">
+        <div class="panel panel-warn">
+          <h3>6 Warning Signs</h3>
+          <ol class="signs-list">
+            <li><strong>Urgency:</strong> Pushes you to pay or act right now.</li>
+            <li><strong>Threats:</strong> Threatens arrest, deportation, or harm.</li>
+            <li><strong>Unusual payment:</strong> Asks for gift cards, crypto, or cash courier.</li>
+            <li><strong>Unexpected links:</strong> Sends a link to pay, claim a refund, or log in.</li>
+            <li><strong>Secrecy:</strong> Tells you not to tell family or anyone else.</li>
+            <li><strong>Codes or IDs:</strong> Asks for your SIN, bank PIN, password, or one-time code.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>Official Help Numbers (Canada / Toronto)</h3>
+          <ul class="help-list">
+            <li><strong>Your bank:</strong> Call the number on the back of your bank card.</li>
+            <li><strong>Canadian Anti-Fraud Centre:</strong> 1-888-495-8501 (<a href="https://antifraudcentre-centreantifraude.ca">antifraudcentre-centreantifraude.ca</a>)</li>
+            <li><strong>Toronto Police non-emergency:</strong> 416-808-2222</li>
+            <li><strong>Community &amp; settlement support:</strong> Call 211 (<a href="https://211ontario.ca">211ontario.ca</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="safeword-box">
+        <strong>Our Family Safe Word:</strong> If someone calls claiming a relative is in trouble, hang up and ask for this word. (Never write a real PIN or password here.)
+        <div class="safeword-line" aria-label="Blank line to write family safe word"></div>
+      </div>
+      <p class="footer-note">Made-up examples only. Never enter real personal info. Always verify through an official number you find yourself.</p>
+    </section>
+
+    <!-- HINDI -->
+    <section hidden class="card" lang="hi" dir="ltr" data-lang="hi">
+      <header class="card-header">
+        <h2>Pause and Check — परिवार कार्ड (हिन्दी)</h2>
+        <p class="card-subtitle">पैसे देने, लिंक खोलने या कोड बताने से पहले रुकें। भाषा की सुरक्षा पंक्तियों की जांच वक्ता द्वारा बाकी है।</p>
+      </header>
+      <div class="grid">
+        <div class="panel panel-warn">
+          <h3>6 चेतावनी संकेत</h3>
+          <ol class="signs-list">
+            <li><strong>जल्दबाजी:</strong> अभी तुरंत पैसे देने या कार्रवाई करने का दबाव।</li>
+            <li><strong>धमकी:</strong> गिरफ्तारी, देश से निकालने या नुकसान की धमकी।</li>
+            <li><strong>अनोखा भुगतान:</strong> गिफ्ट कार्ड, क्रिप्टो या नकद कूरियर मांगना।</li>
+            <li><strong>अनचाहा लिंक:</strong> भुगतान, रिफंड या लॉग-इन का लिंक भेजना।</li>
+            <li><strong>बात छिपाना:</strong> परिवार या किसी को न बताने को कहना।</li>
+            <li><strong>कोड या पहचान:</strong> SIN, बैंक PIN, पासवर्ड या ओटीपी मांगना।</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>आधिकारिक मदद नंबर</h3>
+          <ul class="help-list">
+            <li><strong>आपका बैंक:</strong> अपने बैंक कार्ड के पीछे छपे नंबर पर कॉल करें।</li>
+            <li><strong>कैनेडियन एंटी-फ्रॉड सेंटर:</strong> 1-888-495-8501 (<a href="https://antifraudcentre-centreantifraude.ca">antifraudcentre-centreantifraude.ca</a>)</li>
+            <li><strong>टोरंटो पुलिस नॉन-इमरजेंसी:</strong> 416-808-2222</li>
+            <li><strong>समुदाय और सहायता सेवा:</strong> 211 पर कॉल करें (<a href="https://211ontario.ca">211ontario.ca</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="safeword-box">
+        <strong>परिवार का गुप्त शब्द:</strong> यदि कोई कॉल करके कहे कि रिश्तेदार मुसीबत में है, तो फोन काटें और यह शब्द पूछें। (यहां बैंक PIN न लिखें।)
+        <div class="safeword-line" aria-label="Blank line to write family safe word in Hindi"></div>
+      </div>
+      <p class="footer-note">केवल बनाए हुए उदाहरण। असली निजी जानकारी कभी न लिखें।</p>
+    </section>
+
+    <!-- GUJARATI -->
+    <section hidden class="card" lang="gu" dir="ltr" data-lang="gu">
+      <header class="card-header">
+        <h2>Pause and Check — પરિવાર કાર્ડ (ગુજરાતી)</h2>
+        <p class="card-subtitle">પૈસા આપતાં, લિંક ખોલતાં કે કોડ આપતાં પહેલાં થોભો. ભાષાની સુરક્ષા પંક્તિઓની ચકાસણી બોલનાર દ્વારા બાકી છે.</p>
+      </header>
+      <div class="grid">
+        <div class="panel panel-warn">
+          <h3>6 ચેતવણી સંકેતો</h3>
+          <ol class="signs-list">
+            <li><strong>ઉતાવળ:</strong> હમણાં જ પૈસા આપવા કે પગલું ભરવાનું દબાણ.</li>
+            <li><strong>ધમકી:</strong> ધરપકડ, દેશનિકાલ અથવા નુકસાનની ધમકી.</li>
+            <li><strong>અસામાન્ય ચુકવણી:</strong> ગિફ્ટ કાર્ડ, ક્રિપ્ટો કે રોકડ કુરિયર માંગવું.</li>
+            <li><strong>અણધારી લિંક:</strong> ચુકવણી, રિફંડ કે લોગ-ઇન લિંક મોકલવી.</li>
+            <li><strong>ગુપ્તતા:</strong> પરિવાર કે બીજા કોઈને ન કહેવાનું કહેવું.</li>
+            <li><strong>કોડ કે માહિતી:</strong> SIN, બેંક PIN, પાસવર્ડ કે ઓટીપી માંગવો.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>સત્તાવાર મદદ નંબરો</h3>
+          <ul class="help-list">
+            <li><strong>તમારી બેંક:</strong> બેંક કાર્ડની પાછળ લખેલા નંબર પર કોલ કરો.</li>
+            <li><strong>કેનેડિયન એન્ટી-ફ્રોડ સેન્ટર:</strong> 1-888-495-8501 (<a href="https://antifraudcentre-centreantifraude.ca">antifraudcentre-centreantifraude.ca</a>)</li>
+            <li><strong>ટોરોન્ટો પોલીસ નોન-ઇમરજન્સી:</strong> 416-808-2222</li>
+            <li><strong>સમુદાય અને મદદ સેવા:</strong> 211 પર કોલ કરો (<a href="https://211ontario.ca">211ontario.ca</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="safeword-box">
+        <strong>પરિવારનો ગુપ્ત શબ્દ:</strong> જો કોઈ કોલ કરીને કહે કે સગા મુશ્કેલીમાં છે, તો ફોન મૂકીને આ શબ્દ પૂછો. (અહીં PIN કે પાસવર્ડ ન લખો.)
+        <div class="safeword-line" aria-label="Blank line to write family safe word in Gujarati"></div>
+      </div>
+      <p class="footer-note">ફક્ત બનાવેલા ઉદાહરણો. સાચી અંગત માહિતી ક્યારેય નાખશો નહીં.</p>
+    </section>
+
+    <!-- URDU -->
+    <section hidden class="card" lang="ur" dir="rtl" data-lang="ur">
+      <header class="card-header">
+        <h2>Pause and Check — خاندانی کارڈ (اردو)</h2>
+        <p class="card-subtitle">رقم دینے، لنک کھولنے یا کوڈ بتانے سے پہلے رکیں۔ حفاظتی سطروں کا کسی بولنے والے سے جائزہ ابھی باقی ہے۔</p>
+      </header>
+      <div class="grid">
+        <div class="panel panel-warn">
+          <h3>6 انتباہی علامات</h3>
+          <ol class="signs-list">
+            <li><strong>جلد بازی:</strong> ابھی فوری ادائیگی یا کارروائی کا دباؤ۔</li>
+            <li><strong>دھمکی:</strong> گرفتاری، ملک بدری یا نقصان کی دھمکی۔</li>
+            <li><strong>غیر معمولی ادائیگی:</strong> گفٹ کارڈ، کرپٹو یا نقد کوریئر مانگنا۔</li>
+            <li><strong>غیر متوقع لنک:</strong> ادائیگی، ریفنڈ یا لاگ ان کا لنک بھیجنا۔</li>
+            <li><strong>رازداری:</strong> گھر والوں یا کسی اور کو نہ بتانے کا کہنا۔</li>
+            <li><strong>کوڈ یا ذاتی معلومات:</strong> SIN، بینک PIN، پاس ورڈ یا او ٹی پی مانگنا۔</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>سرکاری مدد کے نمبر</h3>
+          <ul class="help-list">
+            <li><strong>آپ کا بینک:</strong> اپنے بینک کارڈ کے پیچھے لکھے نمبر پر کال کریں۔</li>
+            <li><strong>کینیڈین اینٹی فراڈ سینٹر:</strong> 1-888-495-8501 (<a href="https://antifraudcentre-centreantifraude.ca">antifraudcentre-centreantifraude.ca</a>)</li>
+            <li><strong>ٹورنٹو پولیس نان ایمرجنسی:</strong> 416-808-2222</li>
+            <li><strong>کمیونٹی اور امدادی خدمات:</strong> 211 پر کال کریں (<a href="https://211ontario.ca">211ontario.ca</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="safeword-box">
+        <strong>خاندانی خفیہ لفظ:</strong> اگر کوئی کال کر کے کہے کہ رشتہ دار مشکل میں ہے، تو فون بند کریں اور یہ لفظ پوچھیں۔ (یہاں بینک PIN نہ لکھیں۔)
+        <div class="safeword-line" aria-label="Blank line to write family safe word in Urdu"></div>
+      </div>
+      <p class="footer-note">صرف فرضی مثالیں۔ حقیقی ذاتی معلومات ہرگز نہ لکھیں۔</p>
+    </section>
+
+    <!-- MANDARIN -->
+    <section hidden class="card" lang="zh-Hans" dir="ltr" data-lang="zh">
+      <header class="card-header">
+        <h2>Pause and Check — 家庭防骗卡 (中文)</h2>
+        <p class="card-subtitle">付款、点击链接或分享验证码之前先停下来。此卡片不能证明任何信息安全。</p>
+        <span class="review-tag">尚未经过母语者核对</span>
+      </header>
+      <div class="grid">
+        <div class="panel panel-warn">
+          <h3>6个常见警告信号</h3>
+          <ol class="signs-list">
+            <li><strong>催促紧迫：</strong>要求您立刻付款或马上行动。</li>
+            <li><strong>威胁恐吓：</strong>威胁逮捕、遣返或伤害。</li>
+            <li><strong>异常付款：</strong>要求用礼品卡、加密货币或现金快递付款。</li>
+            <li><strong>意外链接：</strong>发送付款、退税或登录链接。</li>
+            <li><strong>要求保密：</strong>要求您不要告诉家人或任何人。</li>
+            <li><strong>索要密码/证件：</strong>索要您的SIN、银行PIN、密码或验证码。</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>官方求助电话</h3>
+          <ul class="help-list">
+            <li><strong>您的银行：</strong>拨打银行卡背面的官方电话。</li>
+            <li><strong>加拿大反诈骗中心 (CAFC)：</strong>1-888-495-8501 (<a href="https://antifraudcentre-centreantifraude.ca">antifraudcentre-centreantifraude.ca</a>)</li>
+            <li><strong>多伦多警察局非紧急热线：</strong>416-808-2222</li>
+            <li><strong>社区与安居协助：</strong>拨打 211 (<a href="https://211ontario.ca">211ontario.ca</a>)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="safeword-box">
+        <strong>家庭安全暗号：</strong>如果有人来电说亲人遇到麻烦，请先挂断并询问这个暗号。（切勿写下真实PIN或密码。）
+        <div class="safeword-line" aria-label="Blank line to write family safe word in Chinese"></div>
+      </div>
+      <p class="footer-note">仅限虚构示例。切勿输入真实个人资料。请自行查找官方号码核实。</p>
+    </section>
+  </main>
+
+  <script type="module">
+    import { LANGS, getLangDir, t } from "./js/i18n.js";
+
+    const picker = document.getElementById("card-language");
+    const print = document.getElementById("print-btn");
+    const back = document.querySelector(".back-link");
+    const url = new URL(location.href);
+    let lang = "en";
+    for (const { code, name } of LANGS) {
+      const option = new Option(name, code);
+      option.lang = code;
+      picker.add(option);
+    }
+    const all = new Option("", "all");
+    picker.add(all);
+    function showCards(choice) {
+      if (LANGS.some(item => item.code === choice)) lang = choice;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = getLangDir(lang);
+      document.title = t("nav.card", lang);
+      back.textContent = t("action.back", lang);
+      back.href = "index.html?lang=" + lang;
+      print.textContent = t("card.print", lang);
+      all.textContent = t("card.all", lang);
+      picker.setAttribute("aria-label", t("home.lang-prompt", lang));
+      picker.value = choice === "all" ? "all" : lang;
+      for (const card of document.querySelectorAll(".card")) {
+        card.hidden = choice !== "all" && card.dataset.lang !== lang;
+        card.querySelector(".safeword-line").removeAttribute("aria-label");
+      }
+      url.searchParams.set("lang", lang);
+      history.replaceState(null, "", url);
+    }
+    picker.addEventListener("change", () => showCards(picker.value));
+    print.addEventListener("click", () => window.print());
+    showCards(url.searchParams.get("lang"));
+  </script>
+</body>
+</html>

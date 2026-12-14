@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <title>Pause and Check</title>
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="app.skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <img class="brand-icon" src="./mark.svg" alt="" width="48" height="48">
+        <div class="brand-text">
+          <h1 class="brand-title" data-i18n="app.title">Pause and Check</h1>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <select id="language" aria-label="Language"></select>
+        <nav class="top-nav" aria-label="Main navigation">
+          <button type="button" class="nav-btn is-active" aria-current="page" data-nav="home" data-i18n="nav.home">Home</button>
+          <a class="nav-btn nav-link" href="card.html" data-i18n="nav.card">Printable Card</a>
+          <button type="button" class="nav-btn" data-nav="safeword" data-i18n="nav.safeword">Safe Word</button>
+          <button type="button" class="nav-btn nav-settings" data-nav="settings">
+            <span class="health-dot" id="header-health-dot" aria-hidden="true"></span>
+            <span data-i18n="nav.settings">Settings</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+  </header>
+
+  <main id="main" class="main-wrap" tabindex="-1">
+    <section class="screen" id="screen-demo" hidden>
+      <p id="demo-step" class="demo-step"></p>
+      <h2 class="screen-heading" data-i18n="demo.title"></h2>
+      <p data-i18n="demo.intro"></p>
+      <div class="action-row" id="demo-choices" role="group" aria-label="Demo format">
+        <button type="button" class="btn-secondary" data-demo="text" data-i18n="channel.text"></button>
+        <button type="button" class="btn-secondary" data-demo="voice" data-i18n="channel.voice"></button>
+        <button type="button" class="btn-secondary" data-demo="image" data-i18n="channel.picture"></button>
+        <button type="button" class="btn-secondary" data-demo="call" data-i18n="channel.call"></button>
+      </div>
+      <div class="card-box">
+        <p id="demo-guide" aria-live="polite"></p>
+        <audio id="demo-audio" controls preload="none" src="./audio/family-demo.wav" hidden></audio>
+        <button type="button" class="btn-secondary" id="demo-listen" data-i18n="demo.listen" hidden></button>
+        <p id="demo-voice-status" role="status" hidden></p>
+        <canvas id="demo-image" width="620" height="560" aria-label="Made-up screenshot, transcribed below" hidden></canvas>
+        <p id="demo-message"></p>
+        <button type="button" class="btn-primary" id="demo-check" data-i18n="action.check"></button>
+        <div id="demo-call" hidden></div>
+      </div>
+    </section>
+    <!-- HOME SCREEN -->
+    <section id="screen-home" class="screen">
+      <h2 class="screen-heading" data-i18n="home.channel-prompt">What did you get?</h2>
+      <div class="channel-grid">
+        <button type="button" class="channel-card" data-channel="text">
+          <span class="channel-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4h18v13H9l-6 4z M7 9h10 M7 13h6"/></svg></span>
+          <span class="channel-title" data-i18n="channel.text">Text or email</span>
+          <span class="channel-desc" data-i18n="channel.text-desc">Paste or type a message</span>
+        </button>
+
+        <button type="button" class="channel-card" data-channel="voice">
+          <span class="channel-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10v4 M7 6v12 M12 2v20 M17 6v12 M21 10v4"/></svg></span>
+          <span class="channel-title" data-i18n="channel.voice">Voice note or speak</span>
+          <span class="channel-desc" data-i18n="channel.voice-desc">Play a clip, upload audio, or speak</span>
+        </button>
+
+        <button type="button" class="channel-card" data-channel="picture">
+          <span class="channel-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M6 2h9l5 5v15H6z M15 2v5h5 M9 13h8 M9 17h8"/></svg></span>
+          <span class="channel-title" data-i18n="channel.file">Open a file</span>
+          <span class="channel-desc" data-i18n="channel.file-desc">A made-up text, email, PDF or picture.</span>
+        </button>
+
+        <button type="button" class="channel-card" data-channel="call">
+          <span class="channel-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h5l2 5-3 3q2 4 6 6l3-3 5 2v5C11 23 1 13 3 3z"/></svg></span>
+          <span class="channel-title" data-i18n="channel.call">Phone call companion</span>
+          <span class="channel-desc" data-i18n="channel.call-desc">Try a scripted demo call with live signs</span>
+        </button>
+      </div>
+      <div class="demo-invite" id="demo-invite">
+        <div><strong data-i18n="demo.title"></strong><br><span data-i18n="demo.intro"></span></div>
+        <button type="button" class="btn-primary" id="start-demo" data-i18n="demo.start"></button>
+      </div>
+
+      <details class="fold">
+        <summary data-i18n="text.examples-heading">Try a made-up example</summary>
+        <div class="fold-body">
+          <div id="home-examples-list" class="examples-list"></div>
+        </div>
+      </details>
+    </section>
+
+    <!-- TEXT SCREEN -->
+    <section id="screen-text" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <h2 class="screen-heading" data-i18n="text.heading">Check a text or email</h2>
+      <p class="field-hint" data-i18n="notice.made-up"></p>
+
+      <div class="card-box">
+        <label class="field-label" for="text-input" data-i18n="text.label">Paste a made-up message</label>
+        <textarea id="text-input" aria-describedby="text-error" class="text-area" rows="5" data-i18n-placeholder="text.placeholder" placeholder="Paste or type a made-up message here..."></textarea>
+        <p id="text-error" class="error-msg" role="alert" hidden></p>
+
+        <div class="action-row">
+          <button type="button" id="btn-check-text" class="btn btn-primary" data-i18n="action.check">Check this</button>
+          <button type="button" id="btn-clear-text" class="btn btn-secondary" data-i18n="action.clear">Clear</button>
+        </div>
+      </div>
+
+      <details class="fold">
+        <summary data-i18n="text.examples-heading">Try a made-up example</summary>
+        <div class="fold-body">
+          <div id="text-examples-list" class="examples-list"></div>
+        </div>
+      </details>
+    </section>
+
+    <!-- VOICE SCREEN -->
+    <section id="screen-voice" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <h2 class="screen-heading" data-i18n="voice.heading">Check a voice note or speak</h2>
+      <p class="field-hint" data-i18n="notice.made-up"></p>
+
+      <details class="fold" open>
+        <summary data-i18n="voice.clips-heading">Made-up audio clips</summary>
+        <div class="fold-body">
+          <div id="voice-clips-list" class="clips-list"></div>
+        </div>
+      </details>
+
+      <div class="card-box">
+        <div class="voice-inputs-grid">
+          <div class="input-group">
+            <label class="field-label" for="voice-file-input" data-i18n="voice.upload-label">Upload an audio file</label>
+            <input id="voice-file-input" class="file-input" type="file" accept="audio/*">
+          </div>
+
+          <div class="input-group">
+            <button type="button" id="btn-record-toggle" class="btn btn-secondary" data-i18n="voice.record-start">Speak into microphone</button>
+          </div>
+        </div>
+
+        <p id="voice-status" class="status-msg" role="status" aria-live="polite" hidden></p>
+
+        <label class="field-label" for="voice-transcript" data-i18n="voice.transcript-label">Transcript (you can edit it)</label>
+        <p class="field-hint" data-i18n="voice.transcript-hint">Fix any words before checking.</p>
+        <textarea id="voice-transcript" aria-describedby="voice-error" class="text-area" rows="4"></textarea>
+        <p id="voice-error" class="error-msg" role="alert" hidden></p>
+
+        <div class="action-row">
+          <button type="button" id="btn-check-voice" class="btn btn-primary" data-i18n="action.check">Check this</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILE SCREEN -->
+    <section id="screen-picture" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <h2 class="screen-heading" data-i18n="file.heading">Check a file</h2>
+      <p class="field-hint" data-i18n="notice.made-up"></p>
+
+      <div class="card-box">
+        <div class="picture-inputs-row">
+          <div class="input-group">
+            <label class="field-label" for="picture-file-input" data-i18n="file.upload-label">Choose a made-up file</label>
+            <input id="picture-file-input" class="file-input" type="file">
+          </div>
+
+          <div class="input-group">
+            <button type="button" id="btn-sample-picture" class="btn btn-secondary" data-i18n="picture.sample-btn">Try made-up sample screenshot</button>
+          </div>
+        </div>
+
+        <div id="picture-preview-wrap" class="picture-preview-wrap" hidden>
+          <img id="picture-preview-img" class="picture-preview-img" alt="">
+        </div>
+
+        <p id="picture-status" class="status-msg" role="status" aria-live="polite" hidden></p>
+        <p id="file-lang-note" class="field-hint" data-i18n="file.lang-note" hidden></p>
+
+        <label class="field-label" for="picture-text" data-i18n="file.extracted-label">Words read from the file (check and edit)</label>
+        <p class="field-hint" data-i18n="picture.extracted-hint">Check and fix the words before checking.</p>
+        <textarea id="picture-text" aria-describedby="picture-error" class="text-area" rows="4"></textarea>
+        <p id="picture-error" class="error-msg" role="alert" hidden></p>
+
+        <div class="action-row">
+          <button type="button" id="btn-check-picture" class="btn btn-primary" data-i18n="action.check">Check this</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL COMPANION SCREEN -->
+    <section id="screen-call" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <div id="call-companion-root"></div>
+    </section>
+
+    <!-- FAMILY SAFE WORD SCREEN -->
+    <section id="screen-safeword" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <h2 class="screen-heading" data-i18n="safeword.heading">Family Safe Word</h2>
+      <p class="field-hint" data-i18n="notice.made-up"></p>
+
+      <div class="card-box">
+        <p class="body-copy" data-i18n="safeword.desc">
+          Pick a private word or phrase with your family to confirm real urgent calls.
+        </p>
+
+        <label class="field-label" for="safeword-input" data-i18n="safeword.input-label">Your family safe word</label>
+        <input id="safeword-input" class="text-input" type="text" data-i18n-placeholder="safeword.placeholder" placeholder="Example: blue mango">
+
+        <div class="action-row">
+          <button type="button" id="btn-save-safeword" class="btn btn-primary" data-i18n="safeword.save-local">Save on this device</button>
+          <button type="button" id="btn-clear-safeword" class="btn btn-secondary" data-i18n="safeword.clear">Clear</button>
+        </div>
+
+        <p id="safeword-status" class="status-msg" role="status" aria-live="polite" hidden></p>
+        <p class="field-hint" data-i18n="safeword.privacy-note">
+          Stored only in this browser on this device. Nothing is sent anywhere.
+        </p>
+      </div>
+    </section>
+
+    <!-- SETTINGS SCREEN -->
+    <section id="screen-settings" class="screen" hidden>
+      <button type="button" class="btn btn-back" data-nav="home" data-i18n="action.back">Back</button>
+      <h2 class="screen-heading" data-i18n="settings.heading">Settings &amp; Local Services</h2>
+
+      <div class="card-box">
+        <label class="toggle-row" for="toggle-local-ai">
+          <input id="toggle-local-ai" class="toggle-checkbox" type="checkbox">
+          <span class="toggle-text">
+            <span class="toggle-title" data-i18n="settings.ai-toggle">Use local AI</span>
+            <span class="field-hint" data-i18n="settings.ai-desc">
+              Starts Ollama on this device when needed.
+            </span>
+          </span>
+        </label>
+        <p class="field-hint" id="ai-state" role="status"></p>
+      </div>
+
+      <div class="card-box">
+        <label class="toggle-row" for="toggle-lookup-online">
+          <input id="toggle-lookup-online" class="toggle-checkbox" type="checkbox">
+          <span class="toggle-text">
+            <span class="toggle-title" data-i18n="settings.online-toggle">Look up official pages online (optional)</span>
+            <span class="field-hint" data-i18n="settings.online-desc">
+              Off by default. When on, only a public company name such as "Scotiabank" is searched, never your message. Pages checked before are kept on this computer.
+            </span>
+          </span>
+        </label>
+      </div>
+
+      <details class="fold">
+        <summary data-i18n="settings.health-heading">Local service status</summary>
+        <div class="fold-body">
+          <ul class="health-list" aria-live="polite">
+            <li class="health-item">
+              <span class="health-name" data-i18n="settings.status-rules">System 1 rules (browser)</span>
+              <span class="health-badge is-on" id="status-rules-badge" data-i18n="settings.status-on">Ready</span>
+            </li>
+            <li class="health-item">
+              <span class="health-name" data-i18n="settings.status-ollama">Local AI (Ollama)</span>
+              <span class="health-badge is-checking" id="status-ollama-badge" data-i18n="settings.status-checking">Checking...</span>
+            </li>
+            <li class="health-item">
+              <span class="health-name" data-i18n="settings.status-whisper">Local speech (Whisper)</span>
+              <span class="health-badge is-checking" id="status-whisper-badge" data-i18n="settings.status-checking">Checking...</span>
+            </li>
+          </ul>
+          <div class="action-row">
+            <button type="button" id="btn-refresh-health" class="btn btn-secondary" data-i18n="settings.refresh">Refresh status</button>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="screen-result" class="screen" hidden>
+      <button type="button" id="btn-result-back" class="btn btn-back" data-i18n="action.back">Back</button>
+      <button type="button" id="demo-next" class="btn-primary" hidden></button>
+      <div id="result-root"></div>
+    </section>
+    <aside class="privacy-note" role="note">
+      <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true">
+        <rect x="6" y="7" width="36" height="26" rx="4"/>
+        <path d="M24 33v7M14 40h20M20 19v-3a4 4 0 0 1 8 0v3"/>
+        <rect x="17" y="19" width="14" height="9" rx="2"/>
+      </svg>
+      <div><strong data-i18n="privacy.device"></strong><p id="privacy-detail"></p></div>
+    </aside>
+    <p id="lang-review-banner" class="field-hint" data-i18n="notice.lang-review" hidden></p>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Models are downloaded on each laptop, never committed
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+models/
+# Local and private
+.env
+.env.*
+me.md
+room/
+*.local.*
+.DS_Store
+__pycache__/
+node_modules/
+
+# Local verified-source store (public page facts only)
+/data/
+
+# Private project materials
+/AGENTS.md
+/.claude/
+/hackathon/
+/story/
+/slides/
+/specs/
+/research/
+/content/
+/responsible-ai-note.md
+/tools/owners.json

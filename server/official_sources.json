@@ -1,0 +1,300 @@
+{
+  "scotiabank": [
+    {
+      "org": "Scotiabank",
+      "title": "Scotiabank Security & Fraud Protection",
+      "url": "https://www.scotiabank.com/ca/en/security.html",
+      "summary": "Scotiabank states it will never call, text, or email asking for your PIN, password, or one-time verification code, or ask you to move money to a safe account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Official Canadian guidance warns against urgent calls or texts claiming to be your bank. Hang up and call the number printed on the back of your bank card."
+    },
+    {
+      "org": "Scotiabank",
+      "title": "Report an incident or suspicious activity",
+      "url": "https://www.scotiabank.com/ca/en/about/contact-us/security/report-an-incident-or-suspicious-activity.html",
+      "summary": "Scotiabank explains how to report a suspicious email, website or call that claims to be the bank."
+    },
+    {
+      "org": "Scotiabank",
+      "title": "Common scams",
+      "url": "https://www.scotiabank.com/ca/en/about/contact-us/security/security-tools-and-tips/email-fraud.html",
+      "summary": "Scotiabank describes common email and text scams and what the bank will not ask you to do."
+    }
+  ],
+  "td bank": [
+    {
+      "org": "TD Bank",
+      "title": "TD Fraud Protection & Security",
+      "url": "https://www.td.com/ca/en/about-td/privacy-and-security/how-we-protect-you/fraud-protection",
+      "summary": "TD states it will never ask you to share your EasyWeb password, PIN, or one-time security code, or tell you to transfer funds to protect your account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Verify any bank alert by calling the official phone number on the back of your TD card instead of clicking links or replying to texts."
+    }
+  ],
+  "rbc": [
+    {
+      "org": "RBC",
+      "title": "RBC Cyber Security & Fraud Prevention",
+      "url": "https://www.rbc.com/cyber-security/index.html",
+      "summary": "RBC states it will never ask for your password, PIN, or two-step verification codes by phone, text, or email, or ask you to send funds to secure your account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Verify unexpected bank alerts by calling the official number on the back of your card."
+    }
+  ],
+  "bmo": [
+    {
+      "org": "BMO",
+      "title": "BMO Security Centre",
+      "url": "https://www.bmo.com/main/personal/ways-to-bank/security-centre/",
+      "summary": "BMO states it will never contact you to request your banking password, PIN, or one-time passcode, or ask you to move money to another account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Never click login links in urgent texts. Call the official number on the back of your card."
+    }
+  ],
+  "cibc": [
+    {
+      "org": "CIBC",
+      "title": "CIBC Fraud Prevention",
+      "url": "https://www.cibc.com/en/privacy-security/fraud-prevention.html",
+      "summary": "CIBC states it will never ask you to share your password, PIN, or one-time verification code by phone, text, or email, or ask you to send money to protect your account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Confirm any urgent alert by calling the number printed on the back of your CIBC card."
+    }
+  ],
+  "tangerine": [
+    {
+      "org": "Tangerine",
+      "title": "Tangerine Security & Fraud",
+      "url": "https://www.tangerine.ca/en/security",
+      "summary": "Tangerine states it will never ask for your PIN, password, or security verification codes by phone, email, or text message."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Contact Tangerine directly through its official app or website rather than message links."
+    }
+  ],
+  "simplii": [
+    {
+      "org": "Simplii Financial",
+      "title": "Simplii Fraud Prevention",
+      "url": "https://www.simplii.com/en/privacy-security/fraud-prevention.html",
+      "summary": "Simplii states it will never ask for your password, PIN, or one-time verification code over the phone, email, or text."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Verify alerts by calling the official number on the back of your bank card."
+    }
+  ],
+  "national bank": [
+    {
+      "org": "National Bank",
+      "title": "National Bank Security & Fraud Prevention",
+      "url": "https://www.nbc.ca/personal/security.html",
+      "summary": "National Bank states it will never ask for your PIN, password, or security code by text, email, or phone, or ask you to transfer funds for safekeeping."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Call the official phone number on the back of your bank card to verify any alert."
+    }
+  ],
+  "interac": [
+    {
+      "org": "Interac",
+      "title": "Interac Security & Fraud Prevention",
+      "url": "https://www.interac.ca/en/consumers/security/",
+      "summary": "Interac warns never to share e-Transfer links or security answers with strangers, and to verify unexpected transfer requests directly with the sender using a trusted contact."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Bank & Financial Scams Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/bank-banque-eng.htm",
+      "summary": "Once an Interac e-Transfer is deposited, it usually cannot be reversed. Verify first."
+    }
+  ],
+  "rogers": [
+    {
+      "org": "Rogers",
+      "title": "Rogers Fraud & Security Support",
+      "url": "https://www.rogers.com/support/resolve-a-concern/fraud-and-security",
+      "summary": "Rogers warns that scammers send fake refund or billing texts with links. It will never ask for your account PIN or one-time verification code via unsolicited messages."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing & Text Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Check your account directly in the official provider app or website instead of clicking links."
+    }
+  ],
+  "bell": [
+    {
+      "org": "Bell",
+      "title": "Bell Security & Fraud Protection",
+      "url": "https://www.bell.ca/security",
+      "summary": "Bell states it will never ask you to share your account password, PIN, or verification codes by text or unexpected phone call, or ask for gift card payments."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing & Text Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Log in through Bell's official website directly rather than following links in messages."
+    }
+  ],
+  "telus": [
+    {
+      "org": "Telus",
+      "title": "Telus Security & Fraud Awareness",
+      "url": "https://www.telus.com/en/about/security",
+      "summary": "Telus warns against unsolicited calls or texts offering urgent billing refunds or asking for your account PIN, password, or one-time security code."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing & Text Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Verify billing messages directly in your official Telus account before clicking or paying."
+    }
+  ],
+  "canada post": [
+    {
+      "org": "Canada Post",
+      "title": "Recognizing Fraudulent Emails and Texts",
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/support/kb/company-policies/privacy-security/how-to-recognize-a-fraudulent-email-or-text-message",
+      "summary": "Canada Post states it does not send unsolicited texts or emails asking for credit card details, personal information, or fees to release or redeliver a parcel."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing & Delivery Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Track parcels only on the official Canada Post website rather than clicking message links."
+    }
+  ],
+  "ircc": [
+    {
+      "org": "IRCC (Government of Canada)",
+      "title": "Protect Yourself from Immigration Fraud",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud.html",
+      "summary": "IRCC states it will never threaten arrest or deportation by phone, ask for payment by gift card, crypto, or e-Transfer, or ask for money to keep an application open."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Immigration Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/immigration-eng.htm",
+      "summary": "Check your immigration application status only through your official IRCC online account."
+    }
+  ],
+  "cra": [
+    {
+      "org": "Canada Revenue Agency",
+      "title": "Recognize a Scam (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html",
+      "summary": "The CRA states it will never threaten immediate arrest, demand payment by gift card, cryptocurrency, or Interac e-Transfer, or send links to claim a tax refund."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Tax Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/tax-impot-eng.htm",
+      "summary": "Verify any tax message directly inside CRA My Account or by calling CRA's official line."
+    }
+  ],
+  "service canada": [
+    {
+      "org": "Service Canada",
+      "title": "Service Canada Fraud & SIN Scams",
+      "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/service-canada/fraud.html",
+      "summary": "Service Canada states it will never call threatening arrest, claim your SIN is blocked, or demand payment by gift card, wire transfer, or cryptocurrency."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Government Impersonation Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/government-gouvernement-eng.htm",
+      "summary": "Hang up on threatening calls claiming to be government agencies and check canada.ca directly."
+    }
+  ],
+  "paypal": [
+    {
+      "org": "PayPal",
+      "title": "PayPal Security & Phishing Guidance",
+      "url": "https://www.paypal.com/ca/security",
+      "summary": "PayPal states it will never ask for your password, PIN, or one-time security code by phone, email, or text, or demand payment to unlock an account."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Log in directly at paypal.com to check notices instead of clicking links in emails or texts."
+    }
+  ],
+  "amazon": [
+    {
+      "org": "Amazon.ca",
+      "title": "Identifying Fake Amazon Messages",
+      "url": "https://www.amazon.ca/gp/help/customer/display.html?nodeId=G4YFYCCNUSENA23B",
+      "summary": "Amazon states it will never ask you to verify an order by sharing passwords, one-time codes, or paying by gift card over the phone."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Phishing Scam Guidance",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/phishing-hameconnage-eng.htm",
+      "summary": "Check orders directly in your official Amazon account rather than calling numbers in texts."
+    }
+  ],
+  "friend money request": [
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Emergency & Impersonation Scams",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/emergency-urgence-eng.htm",
+      "summary": "Official Canadian fraud guidance warns that scammers impersonate friends or relatives in urgent trouble and ask for e-transfers, cash, or gift cards. Always hang up or pause and verify using a saved phone number or family safe word."
+    },
+    {
+      "org": "Government of Canada",
+      "title": "Protect Yourself from Scams and Fraud",
+      "url": "https://www.canada.ca/en/services/life-events/retirement/protect-yourself-scams-fraud.html",
+      "summary": "Take time to verify unexpected money requests directly with your friend using a phone number you already trust, never a number sent in the message."
+    }
+  ],
+  "family emergency scam": [
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Emergency & Grandparent Scams",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/emergency-urgence-eng.htm",
+      "summary": "Official Canadian fraud guidance warns that scammers impersonate friends or relatives in urgent trouble and ask for e-transfers, cash, or gift cards. Always hang up or pause and verify using a saved phone number or family safe word."
+    },
+    {
+      "org": "Government of Canada",
+      "title": "Protect Yourself from Scams and Fraud",
+      "url": "https://www.canada.ca/en/services/life-events/retirement/protect-yourself-scams-fraud.html",
+      "summary": "Police, courts, and hospitals do not demand bail or emergency fees via gift cards, cash couriers, or secrecy. Pause and call a trusted relative first."
+    },
+    {
+      "org": "Canadian Anti-Fraud Centre",
+      "title": "Emergency-grandparent scam",
+      "url": "https://antifraudcentre-centreantifraude.ca/features-vedette/2023/02/grandparent-scam-arnaque-grands-parents-eng.htm",
+      "summary": "Scammers pretend to be a grandchild, police or a lawyer and ask for money right away. Hang up and call your family member on a number you already have."
+    }
+  ]
+}

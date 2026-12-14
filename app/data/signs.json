@@ -1,0 +1,109 @@
+{
+  "urgency": {
+    "id": "urgency",
+    "official": {
+      "org": "Canada.ca",
+      "quoteKey": "official.general.urgency",
+      "url": "https://www.canada.ca/en/services/life-events/retirement/protect-yourself-scams-fraud.html"
+    },
+    "byOrg": {
+      "ircc": {
+        "org": "IRCC",
+        "quoteKey": "official.ircc.urgency",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/newcomers.html"
+      }
+    }
+  },
+  "threat": {
+    "id": "threat",
+    "official": {
+      "org": "IRCC",
+      "quoteKey": "official.ircc.threat",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/newcomers.html"
+    },
+    "byOrg": {
+      "cra": {
+        "org": "CRA",
+        "quoteKey": "official.cra.threat",
+        "url": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html"
+      }
+    }
+  },
+  "unusual-payment": {
+    "id": "unusual-payment",
+    "official": {
+      "org": "CRA",
+      "quoteKey": "official.cra.payment",
+      "url": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html"
+    },
+    "byOrg": {
+      "ircc": {
+        "org": "IRCC",
+        "quoteKey": "official.ircc.payment",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/newcomers.html"
+      }
+    }
+  },
+  "link": {
+    "id": "link",
+    "official": {
+      "org": "Get Cyber Safe",
+      "quoteKey": "official.general.link",
+      "url": "https://www.getcybersafe.gc.ca/en"
+    },
+    "byOrg": {
+      "cra": {
+        "org": "CRA",
+        "quoteKey": "official.cra.link",
+        "url": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html"
+      }
+    }
+  },
+  "secrecy": {
+    "id": "secrecy",
+    "official": {
+      "org": "Canada.ca",
+      "quoteKey": "official.general.secrecy",
+      "url": "https://www.canada.ca/en/services/life-events/retirement/protect-yourself-scams-fraud.html"
+    }
+  },
+  "asks-personal-info": {
+    "id": "asks-personal-info",
+    "official": {
+      "org": "Service Canada",
+      "quoteKey": "official.sc.sin",
+      "url": "https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html"
+    },
+    "byOrg": {
+      "bank": {
+        "org": "Canada.ca",
+        "quoteKey": "official.bank.info",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/money/banking.html"
+      }
+    }
+  },
+  "impersonates-government": {
+    "id": "impersonates-government",
+    "official": {
+      "org": "IRCC",
+      "quoteKey": "official.ircc.impersonation",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/newcomers.html"
+    }
+  },
+  "family-emergency": {
+    "id": "family-emergency",
+    "official": {
+      "org": "CAFC",
+      "quoteKey": "official.general.family",
+      "url": "https://antifraudcentre-centreantifraude.ca/features-vedette/2026/02/month-prevention-mois-eng.htm"
+    }
+  },
+  "too-good-to-be-true": {
+    "id": "too-good-to-be-true",
+    "official": {
+      "org": "CAFC",
+      "quoteKey": "official.general.prize",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/service-eng.htm"
+    }
+  }
+}

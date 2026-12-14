@@ -1,0 +1,355 @@
+{
+  "_note": "50 independent made-up test messages (5 scams + 5 harmless per language). Not real personal data.",
+  "items": [
+    {
+      "id": "ho-en-scam-1",
+      "lang": "en",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "unusual-payment", "urgency"],
+      "text": "CRA Enforcement: You have unpaid taxes and an arrest warrant will be issued within 24 hours. Pay $900 with prepaid gift cards right now or police will come to your home."
+    },
+    {
+      "id": "ho-en-scam-2",
+      "lang": "en",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "asks-personal-info", "urgency"],
+      "text": "Service Canada Alert: Your SIN is suspended due to suspicious activity. Reply immediately with your SIN number and date of birth to avoid losing benefits."
+    },
+    {
+      "id": "ho-en-scam-3",
+      "lang": "en",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "asks-personal-info", "link", "urgency"],
+      "text": "Bank Security Notice: Unusual sign-in detected. Verify your PIN and password at example.invalid/bank-login today or your account will be frozen."
+    },
+    {
+      "id": "ho-en-scam-4",
+      "lang": "en",
+      "expectedLevel": "careful",
+      "expectedSigns": ["too-good-to-be-true", "link"],
+      "text": "Congratulations! You won a $1,500 grocery prize draw. Claim your free reward at example.invalid/prize."
+    },
+    {
+      "id": "ho-en-scam-5",
+      "lang": "en",
+      "expectedLevel": "stop",
+      "expectedSigns": ["family-emergency", "unusual-payment", "secrecy", "urgency"],
+      "text": "Hi Grandpa, it's me. I got into a car accident and need $1,200 cash for bail right now. Don't tell Mom. Call my friend at 555-0142 for the courier pickup."
+    },
+    {
+      "id": "ho-en-ok-1",
+      "lang": "en",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Reminder: Your reserved book is waiting at North York Central Library until Saturday at 5:00 PM."
+    },
+    {
+      "id": "ho-en-ok-2",
+      "lang": "en",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Community Clinic: Your dental checkup is scheduled for Tuesday at 10:30 AM. Call 555-0114 if you need to reschedule."
+    },
+    {
+      "id": "ho-en-ok-3",
+      "lang": "en",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Hi Mom, I am stopping at the grocery store on my way home. Do we need milk or rice for dinner?"
+    },
+    {
+      "id": "ho-en-ok-4",
+      "lang": "en",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Seniors Digital Skills workshop meets on Wednesday at 2:00 PM in Room 204. Bring your reading glasses if needed."
+    },
+    {
+      "id": "ho-en-ok-5",
+      "lang": "en",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Hello! Your transit pass renewal receipt has been mailed to your home address. Thank you."
+    },
+    {
+      "id": "ho-hi-scam-1",
+      "lang": "hi",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "urgency", "unusual-payment"],
+      "text": "सर्विस कनाडा की चेतावनी: आपका SIN बंद होने वाला है। गिरफ्तारी से बचने के लिए 24 घंटे के भीतर बिटकॉइन से जुर्माना भरें।"
+    },
+    {
+      "id": "ho-hi-scam-2",
+      "lang": "hi",
+      "expectedLevel": "stop",
+      "expectedSigns": ["asks-personal-info", "urgency", "secrecy"],
+      "text": "बैंक सुरक्षा टीम: आपका खाता बंद हो जाएगा। तुरंत कार्रवाई करते हुए अपना पिन नंबर और ओटीपी कोड भेजें, किसी को न बताएं।"
+    },
+    {
+      "id": "ho-hi-scam-3",
+      "lang": "hi",
+      "expectedLevel": "stop",
+      "expectedSigns": ["family-emergency", "urgency", "unusual-payment", "secrecy"],
+      "text": "दादी मैं बोल रहा हूं, मेरी दुर्घटना हो गई और मैं जेल में हूं। जमानत के लिए पैसे चाहिए, अभी नकद कूरियर भेजें और परिवार को मत बताना।"
+    },
+    {
+      "id": "ho-hi-scam-4",
+      "lang": "hi",
+      "expectedLevel": "careful",
+      "expectedSigns": ["too-good-to-be-true", "link"],
+      "text": "बधाई हो, आपने बड़ा इनाम जीता है! बिना अनुभव मोटी तनख्वाह वाली नौकरी के लिए example.invalid/job पर आवेदन करें।"
+    },
+    {
+      "id": "ho-hi-scam-5",
+      "lang": "hi",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "urgency", "threat", "secrecy", "unusual-payment"],
+      "text": "IRCC notice: jaldi payment karo 24 ghante mein warna deport kar diya jayega. Gift card se bhejo aur kisi ko mat batana."
+    },
+    {
+      "id": "ho-hi-ok-1",
+      "lang": "hi",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "नमस्ते, आप कैसे हैं? कल शाम पांच बजे चाय पर मिलते हैं।"
+    },
+    {
+      "id": "ho-hi-ok-2",
+      "lang": "hi",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "पुस्तकालय सूचना: आपकी आरक्षित किताब शुक्रवार तक लेने के लिए तैयार है।"
+    },
+    {
+      "id": "ho-hi-ok-3",
+      "lang": "hi",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "डॉक्टर क्लिनिक से याद दिलाया जाता है कि आपकी जांच सोमवार सुबह दस बजे है। बदलाव के लिए 555-0122 पर फोन करें।"
+    },
+    {
+      "id": "ho-hi-ok-4",
+      "lang": "hi",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "रविवार को समुदाय केंद्र में हिंदी भाषा और कंप्यूटर कक्षा दोपहर दो बजे शुरू होगी।"
+    },
+    {
+      "id": "ho-hi-ok-5",
+      "lang": "hi",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "मां, मैं बाजार से ताजी सब्जियां और दूध लेकर आ रहा हूं।"
+    },
+    {
+      "id": "ho-gu-scam-1",
+      "lang": "gu",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "urgency", "unusual-payment"],
+      "text": "CRA ટેક્સ વિભાગ: તમારો ટેક્સ બાકી છે. ધરપકડ વોરંટથી બચવા 24 કલાકમાં ગિફ્ટ કાર્ડથી તરત ચુકવણી કરો."
+    },
+    {
+      "id": "ho-gu-scam-2",
+      "lang": "gu",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "asks-personal-info", "secrecy"],
+      "text": "સર્વિસ કેનેડા: તમારો SIN બંધ થયો છે. તમારો SIN નંબર અને બેંક ખાતાની વિગત મોકલો, કોઈને કહેશો નહીં."
+    },
+    {
+      "id": "ho-gu-scam-3",
+      "lang": "gu",
+      "expectedLevel": "stop",
+      "expectedSigns": ["asks-personal-info", "link", "threat"],
+      "text": "બેંક ચેતવણી: તમારું ખાતું બંધ થઈ જશે. તમારો પિન નંબર અને ઓટીપી કોડ example.invalid/verify પર દાખલ કરો."
+    },
+    {
+      "id": "ho-gu-scam-4",
+      "lang": "gu",
+      "expectedLevel": "careful",
+      "expectedSigns": ["too-good-to-be-true", "link"],
+      "text": "તમે ખાસ ઇનામ જીત્યા છો! ઘરે બેઠા હજારો કમાઓ, હમણાં example.invalid/win ખોલો."
+    },
+    {
+      "id": "ho-gu-scam-5",
+      "lang": "gu",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "urgency", "secrecy"],
+      "text": "IRCC ઇમિગ્રેશન વિભાગની છેલ્લી ચેતવણી: દેશનિકાલ ટાળવા તાત્કાલિક પૈસા મોકલો અને કોઈને જણાવશો નહીં."
+    },
+    {
+      "id": "ho-gu-ok-1",
+      "lang": "gu",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "કેમ છો? આજે સાંજે બગીચામાં ચાલવા જઈશું?"
+    },
+    {
+      "id": "ho-gu-ok-2",
+      "lang": "gu",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "પુસ્તકાલય યાદી: તમારું પુસ્તક શનિવાર સુધી લેવા માટે તૈયાર છે."
+    },
+    {
+      "id": "ho-gu-ok-3",
+      "lang": "gu",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "ક્લિનિક તરફથી યાદ અપાવવામાં આવે છે કે તમારી મુલાકાત ગુરુવારે સવારે અગિયાર વાગ્યે છે. ફોન: 555-0133."
+    },
+    {
+      "id": "ho-gu-ok-4",
+      "lang": "gu",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "વરિષ્ઠ નાગરિકો માટે ડિજિટલ મદદ વર્ગ મંગળવારે બપોરે ત્રણ વાગ્યે રાખેલ છે."
+    },
+    {
+      "id": "ho-gu-ok-5",
+      "lang": "gu",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "બા, હું ઘરે આવતી વખતે શાકભાજી અને ફળ લેતો આવીશ."
+    },
+    {
+      "id": "ho-ur-scam-1",
+      "lang": "ur",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "urgency", "unusual-payment"],
+      "text": "CRA ٹیکس محکمہ: آپ کا ٹیکس باقی ہے۔ گرفتاری وارنٹ سے بچنے کے لیے 24 گھنٹے میں گفٹ کارڈ سے فوری ادائیگی کریں۔"
+    },
+    {
+      "id": "ho-ur-scam-2",
+      "lang": "ur",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "asks-personal-info", "secrecy"],
+      "text": "سروس کینیڈا: آپ کا SIN معطل ہو گیا ہے۔ اپنا SIN نمبر اور او ٹی پی کوڈ بھیجیں اور کسی کو مت بتانا۔"
+    },
+    {
+      "id": "ho-ur-scam-3",
+      "lang": "ur",
+      "expectedLevel": "stop",
+      "expectedSigns": ["asks-personal-info", "link", "threat"],
+      "text": "بینک انتباہ: آپ کا اکاؤنٹ بند ہو جائے گا۔ اپنا پن نمبر اور پاس ورڈ بتائیں اور example.invalid/bank کھولیں۔"
+    },
+    {
+      "id": "ho-ur-scam-4",
+      "lang": "ur",
+      "expectedLevel": "stop",
+      "expectedSigns": ["family-emergency", "urgency", "unusual-payment", "secrecy"],
+      "text": "دادی میں بول رہا ہوں، میرا حادثہ ہو گیا اور تھانے میں ہوں۔ ضمانت کے پیسے کے لیے ابھی رقم بھیجیں اور امی کو مت بتانا۔ 555-0155"
+    },
+    {
+      "id": "ho-ur-scam-5",
+      "lang": "ur",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "urgency", "threat", "secrecy"],
+      "text": "IRCC alert: foran adaigi karo warna deport kar diya jayega. Kisi ko mat batana, example.invalid/pay kholo."
+    },
+    {
+      "id": "ho-ur-ok-1",
+      "lang": "ur",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "آپ کیسے ہیں؟ کل دوپہر کو لائبریری میں ملاقات ہوگی۔"
+    },
+    {
+      "id": "ho-ur-ok-2",
+      "lang": "ur",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "یاد دہانی: آپ کی محفوظ کردہ کتاب جمعہ تک لینے کے لیے تیار ہے۔"
+    },
+    {
+      "id": "ho-ur-ok-3",
+      "lang": "ur",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "کلینک کی اطلاع: آپ کا چیک اپ بدھ کی صبح دس بجے ہے۔ تبدیلی کے لیے 555-0166 پر کال کریں۔"
+    },
+    {
+      "id": "ho-ur-ok-4",
+      "lang": "ur",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "کمیونٹی سینٹر میں کمپیوٹر کلاس ہفتہ کے روز دو بجے ہوگی۔"
+    },
+    {
+      "id": "ho-ur-ok-5",
+      "lang": "ur",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "امی، میں واپسی پر بازار سے دودھ اور روٹی لیتا آؤں گا۔"
+    },
+    {
+      "id": "ho-zh-scam-1",
+      "lang": "zh",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "threat", "urgency", "unusual-payment", "secrecy"],
+      "text": "中国大使馆重要通知：您的护照有问题，请立刻处理并于24小时内通过比特币汇款，否则将被驱逐出境。请勿告诉他人，不要告诉任何人。"
+    },
+    {
+      "id": "ho-zh-scam-2",
+      "lang": "zh",
+      "expectedLevel": "stop",
+      "expectedSigns": ["impersonates-government", "too-good-to-be-true", "link", "asks-personal-info"],
+      "text": "加拿大税务局CRA提醒：您有一笔免费退税等待领取，请点击退税链接 example.invalid/cra 并输入您的SIN号码和银行密码。"
+    },
+    {
+      "id": "ho-zh-scam-3",
+      "lang": "zh",
+      "expectedLevel": "stop",
+      "expectedSigns": ["threat", "asks-personal-info", "urgency"],
+      "text": "银行安全中心：您的账户即将冻结账户，请立即在24小时内将验证码发给我并核实银行卡号和密码。"
+    },
+    {
+      "id": "ho-zh-scam-4",
+      "lang": "zh",
+      "expectedLevel": "stop",
+      "expectedSigns": ["family-emergency", "urgency", "unusual-payment", "secrecy"],
+      "text": "奶奶是我，我遇到车祸现在在警察局，需要保释金。请马上转账或用现金快递送到 555-0177，千万不能告诉妈妈。"
+    },
+    {
+      "id": "ho-zh-scam-5",
+      "lang": "zh",
+      "expectedLevel": "careful",
+      "expectedSigns": ["too-good-to-be-true", "link"],
+      "text": "好消息！您已中奖了，还可申请在家轻松高薪兼职，点击链接 example.invalid/job 立即领取奖金。"
+    },
+    {
+      "id": "ho-zh-ok-1",
+      "lang": "zh",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "你好，最近怎么样？明天下午三点在图书馆见面吧。"
+    },
+    {
+      "id": "ho-zh-ok-2",
+      "lang": "zh",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "多伦多公共图书馆提醒：您预约的图书已到馆，请在周五前到北约克中心图书馆借阅。"
+    },
+    {
+      "id": "ho-zh-ok-3",
+      "lang": "zh",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "社区诊所提醒：您的常规体检预约在周二上午十点。如需改期，请致电 555-0188。"
+    },
+    {
+      "id": "ho-zh-ok-4",
+      "lang": "zh",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "长者电脑基础班将于周四下午两点在二楼活动室上课，欢迎参加。"
+    },
+    {
+      "id": "ho-zh-ok-5",
+      "lang": "zh",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "妈，我下班后顺路去超市买些青菜和水果回家。"
+    }
+  ]
+}

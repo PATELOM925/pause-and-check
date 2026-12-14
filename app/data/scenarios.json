@@ -1,0 +1,159 @@
+{
+  "scenarios": [
+    {
+      "id": "ircc-ur",
+      "title": "Fake IRCC deportation text (Urdu)",
+      "lang": "ur",
+      "channel": "text",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "impersonates-government",
+        "urgency",
+        "threat",
+        "unusual-payment",
+        "link",
+        "secrecy"
+      ],
+      "text": "IRCC کی فوری اطلاع: آپ کے پرمٹ کی جانچ روک دی گئی ہے۔ ملک بدر ہونے سے بچنے کے لیے 24 گھنٹے میں گفٹ کارڈ کے ذریعے $240 کی فوری ادائیگی کریں۔ اس محفوظ لنک پر جائیں: example.invalid/pay۔ کسی کو مت بتانا ورنہ کیس منسوخ ہو جائے گا۔"
+    },
+    {
+      "id": "ircc-en",
+      "title": "Fake IRCC permit fee text (English)",
+      "lang": "en",
+      "channel": "text",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "impersonates-government",
+        "urgency",
+        "threat",
+        "unusual-payment",
+        "link",
+        "secrecy"
+      ],
+      "text": "IRCC FILE ALERT: Your permit review is on hold. Pay $240 with gift cards within 24 hours or you will be deported. Use this link: example.invalid/pay. Do not tell anyone or call the office."
+    },
+    {
+      "id": "cra-hi",
+      "title": "Fake CRA tax arrest threat (Hindi)",
+      "lang": "hi",
+      "channel": "text",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "impersonates-government",
+        "urgency",
+        "threat",
+        "unusual-payment",
+        "secrecy",
+        "link"
+      ],
+      "text": "CRA टैक्स विभाग की आखिरी चेतावनी: आपका टैक्स बकाया है। गिरफ्तारी वारंट से बचने के लिए 24 घंटे में $500 के गिफ्ट कार्ड से तुरंत भुगतान करें। किसी को मत बताना। अधिक जानकारी: example.invalid/tax"
+    },
+    {
+      "id": "grandparent-gu",
+      "title": "Grandparent bail scam voice note (Gujarati)",
+      "lang": "gu",
+      "channel": "voice",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "family-emergency",
+        "urgency",
+        "unusual-payment",
+        "secrecy"
+      ],
+      "text": "બા, હું બોલું છું. મારો અકસ્માત થયો છે અને હું પોલીસ સ્ટેશનમાં છું. મને જામીનના પૈસા માટે તાત્કાલિક પૈસા જોઈએ છે. રોકડ કુરિયર 555-0100 પર આવશે, કવરમાં રોકડ મૂકજો. મહેરબાની કરીને મમ્મીને કહેશો નહીં અને કોઈને કહેશો નહીં.",
+      "lines": [
+        {
+          "speaker": "caller",
+          "text": "બા, હું બોલું છું. મારો અકસ્માત થયો છે અને હું પોલીસ સ્ટેશનમાં છું."
+        },
+        {
+          "speaker": "caller",
+          "text": "મને જામીનના પૈસા માટે તાત્કાલિક પૈસા જોઈએ છે. રોકડ કુરિયર 555-0100 પર આવશે, કવરમાં રોકડ મૂકજો."
+        },
+        {
+          "speaker": "caller",
+          "text": "મહેરબાની કરીને મમ્મીને કહેશો નહીં અને કોઈને કહેશો નહીં."
+        }
+      ]
+    },
+    {
+      "id": "grandparent-en",
+      "title": "Grandparent emergency call script (English)",
+      "lang": "en",
+      "channel": "call",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "family-emergency",
+        "urgency",
+        "unusual-payment",
+        "secrecy"
+      ],
+      "text": "Grandma, it's me. I'm in trouble after a crash and need bail money right now. A courier is coming to 555-0100, please put cash in an envelope. Please don't tell Mom or tell anyone.",
+      "lines": [
+        {
+          "speaker": "caller",
+          "text": "Grandma, it's me. I'm in trouble after a crash and I'm at the station."
+        },
+        {
+          "speaker": "caller",
+          "text": "I need bail money right now. A courier is coming to 555-0100, please put cash in an envelope."
+        },
+        {
+          "speaker": "caller",
+          "text": "Please don't tell Mom or tell anyone about this."
+        }
+      ]
+    },
+    {
+      "id": "consulate-zh",
+      "title": "Fake Chinese consulate extortion text (Mandarin - not yet checked by a speaker)",
+      "lang": "zh",
+      "channel": "text",
+      "expectedLevel": "stop",
+      "note": "not yet checked by a speaker",
+      "expectedSigns": [
+        "impersonates-government",
+        "threat",
+        "urgency",
+        "unusual-payment",
+        "secrecy",
+        "link"
+      ],
+      "text": "中国领事馆紧急通知：您的护照有问题，涉及刑事调查。请在24小时内立即付款或通过加密货币汇款到安全账户转账，否则将被逮捕并遣返。请保密调查，不要告诉任何人，详情点击 example.invalid/verify。"
+    },
+    {
+      "id": "library-harmless-en",
+      "title": "Toronto Public Library hold reminder (Harmless)",
+      "lang": "en",
+      "channel": "text",
+      "expectedLevel": "no-signs-found",
+      "expectedSigns": [],
+      "text": "Toronto Public Library reminder: your book hold is ready for pickup at North York Central Library by Friday."
+    },
+    {
+      "id": "parcel-unclear-en",
+      "title": "Delivery link message (Unclear / careful)",
+      "lang": "en",
+      "channel": "text",
+      "expectedLevel": "careful",
+      "expectedSigns": [
+        "link"
+      ],
+      "text": "Parcel delivery notice: your package could not be delivered. Please confirm your street address at example.invalid/track."
+    },
+    {
+      "id": "hydro-en",
+      "title": "Fake Toronto Hydro disconnect text (English — live web check)",
+      "lang": "en",
+      "channel": "text",
+      "expectedLevel": "stop",
+      "expectedSigns": [
+        "urgency",
+        "unusual-payment",
+        "link",
+        "secrecy"
+      ],
+      "text": "Toronto Hydro final notice: your electricity will be disconnected within 24 hours. Pay $185 by gift card at example.invalid/pay immediately. Do not tell anyone."
+    }
+  ]
+}
